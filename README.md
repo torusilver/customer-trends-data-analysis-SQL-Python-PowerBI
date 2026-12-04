@@ -7,7 +7,7 @@
 
 
 <div align="center">
-  <img src="images/dashboard.png" alt="Power BI Dashboard - Customer Shopping Behavior" width="800"/>
+  <img src="dashboard.png" alt="Power BI Dashboard - Customer Shopping Behavior" width="800"/>
 </div>
 
 ## 📌 Overview
@@ -37,7 +37,7 @@ The dataset (`customer_shopping_behavior.csv`) contains **3,900 purchase records
 * **Shipping & Spend:** Customers utilizing **Express Shipping** spend measurably more per transaction ($60.48) than those using Standard Shipping ($58.46).
 
 <div align="center">
-  <img src="images/presentation.png" alt="Strategic Recommendations Slide" width="600"/>
+  <img src="presentation.png" alt="Strategic Recommendations Slide" width="600"/>
 </div>
 
 ## 🚀 How to Run
