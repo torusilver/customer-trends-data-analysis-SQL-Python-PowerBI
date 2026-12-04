@@ -5,6 +5,11 @@
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 ![Data Analysis](https://img.shields.io/badge/Data_Analysis-100000?style=for-the-badge)
 
+
+<div align="center">
+  <img src="images/dashboard.png" alt="Power BI Dashboard - Customer Shopping Behavior" width="800"/>
+</div>
+
 ## 📌 Overview
 The goal of this project is to analyze consumer shopping data to uncover purchasing trends, improve customer engagement, and optimize marketing strategies. A leading retail company needed to understand how demographics, product categories, shipping types, and discount factors drive consumer decisions and long-term loyalty.
 
@@ -30,6 +35,10 @@ The dataset (`customer_shopping_behavior.csv`) contains **3,900 purchase records
 * **Loyalty & Subscriptions:** While a strong **80% of customers are repeat buyers**, only **27% are official subscribers**. This highlights a massive upside opportunity to convert non-subscribers, who currently account for 73% of revenue.
 * **Discount Dependency:** **57% of all purchases utilize a discount code**, presenting a structural margin risk that requires promotion optimization.
 * **Shipping & Spend:** Customers utilizing **Express Shipping** spend measurably more per transaction ($60.48) than those using Standard Shipping ($58.46).
+
+<div align="center">
+  <img src="images/presentation.png" alt="Strategic Recommendations Slide" width="600"/>
+</div>
 
 ## 🚀 How to Run
 1. Clone this repository:
