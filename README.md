@@ -28,7 +28,7 @@ The dataset (`customer_shopping_behavior.csv`) contains **3,900 purchase records
 * `Customer_Behavior_Dashboard.pbix`: Interactive Power BI dashboard visualizing KPIs.
 * `Customer-Shopping-Behavior-Analysis.pptx`: Final executive presentation with business recommendations.
 * `Business Problem Document.pdf`: Original business case and project requirements.
-
+ 
 ## 💡 Key Business Insights
 * **Demographic Skew:** Male customers drive **68% of total revenue ($157,890)**, with Young Adults representing the highest-spending age segment overall.
 * **Category Leaders:** **Clothing dominates sales (44% of revenue)**, followed closely by Accessories. Together, they represent over 75% of all sales.
